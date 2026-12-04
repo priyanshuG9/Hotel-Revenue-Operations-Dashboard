@@ -30,6 +30,19 @@ The project focuses on:
 
 The workbook includes supporting worksheets for booking volume by year, monthly booking trends, booking channel analysis, cancellation analysis, lead time analysis, average daily rate, average ADR by hotel type, and KPI views for total bookings and average ADR.
 
+## Dashboard Screenshots
+
+### Cancellation Analysis
+![Cancellation Analysis](screenshots/cancellation-analysis.webp)
+
+### Average Daily Rate
+![Average Daily Rate](screenshots/average-daily-rate.webp)
+
+### Monthly Booking Trends
+![Monthly Booking Trends](screenshots/monthly-booking-trends.webp)
+
+### Booking Channel Analysis
+![Booking Channel Analysis](screenshots/booking-channel-analysis.webp)
 ## Tools & Technologies
 
 - **Tableau** – interactive dashboards and data visualization
